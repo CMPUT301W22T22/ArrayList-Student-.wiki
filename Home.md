@@ -24,6 +24,7 @@ zhouwei zhuoweiyan
 ##  Project 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W22T22/ArrayList-Student-/projects/2)
 * [Storyboard and roles](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/Storyboard-Sequences)
+* [Object-Oriented Analysis](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/Object-Oriented-Analysis)
 
 
 ##  Project 3 Deliverables
