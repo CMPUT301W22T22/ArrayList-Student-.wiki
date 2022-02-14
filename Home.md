@@ -1,4 +1,14 @@
+# Welcome
+
 Welcome to the ArrayList-Student- wiki!    
+
+# Attention
+
+This wiki is based on Markdown
+
+Do not modify the name of SideBar arbitrarily
+
+<del> If necessary, please also change all the links that refer to the renamed SideBar </del>
 
 ## Team Members  
 
