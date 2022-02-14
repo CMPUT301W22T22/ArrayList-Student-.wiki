@@ -3,21 +3,13 @@
 
 ## Roles:
 
-Name or CCID - Task
-
-Ian - ControlPanelView, QRCodeView
-
-
-Jiemin - HighScoreListView, UserProfileView
-
-
-Haoyu - MapView
-
-
-Josh - CodeListView, UserListView
-
-
-Vinay - PhotoView, WelcomeView
+|Name or CCID|Task|
+|---|---|
+|Ian|ControlPanelView, QRCodeView|
+|Jiemin|HighScoreListView, UserProfileView|
+|Haoyu|MapView|
+|Josh|CodeListView, UserListView|
+|Vinay|PhotoView, WelcomeView|
 
 
 
