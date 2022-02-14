@@ -2,7 +2,7 @@
 
 Roles:
 
-CCID - Task
+Name or CCID - Task
 
 Ian - ControlPanelView, QRCodeView
 
