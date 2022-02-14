@@ -14,17 +14,17 @@ Do not modify the name of SideBar arbitrarily
 
 **CCID    Github_ID**
 
-iyurychu Iury1
+* iyurychu _Iury1_
 
-vparab vinay-parab
+* vparab _vinay-parab_
 
-jmgraham Intilyc
+* jmgraham _Intilyc_
 
-haoyu16 HyZ7846
+* haoyu16 _HyZ7846_
 
-jiemin Int-0X7FFFFFFF
+* jiemin _Int-0X7FFFFFFF_
 
-zhouwei zhuoweiyan
+* zhouwei _zhuoweiyan_
 
 
 ##  Project 1 Deliverables
