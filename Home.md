@@ -1,16 +1,4 @@
-## Welcome
-
-Welcome to the ArrayList-Student- wiki!
-
-# Attention
-
-This wiki is based on Markdown
-
-Do not modify the name of SideBar arbitrarily
-
-<del> If necessary, please also change all the links that refer to the renamed SideBar </del>
-
-
+Welcome to the ArrayList-Student- wiki!    
 
 ## Team Members  
 
@@ -35,12 +23,8 @@ zhouwei zhuoweiyan
 
 ##  Project 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W22T22/ArrayList-Student-/projects/2)
-
 * [Storyboard and roles](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/Storyboard-Sequences)
-
 * [Object-Oriented Analysis](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/Object-Oriented-Analysis)
-
-* [User Interface Mockups](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/User-Interface-Mockups)
 
 
 ##  Project 3 Deliverables
