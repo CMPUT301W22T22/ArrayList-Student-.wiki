@@ -12,19 +12,14 @@ Do not modify the name of SideBar arbitrarily
 
 ## Team Members  
 
-**CCID    Github_ID**
-
-* iyurychu _Iury1_
-
-* vparab _vinay-parab_
-
-* jmgraham _Intilyc_
-
-* haoyu16 _HyZ7846_
-
-* jiemin _Int-0X7FFFFFFF_
-
-* zhouwei _zhuoweiyan_
+|  CCID   | Github_ID  |
+|  ----  | ----  |
+| iyurychu  | Iury1 |
+| vparab  | vinay-parab |
+| jmgraham  | Intilyc |
+| haoyu16  | HyZ7846 |
+| jiemin  | Int-0X7FFFFFFF |
+| zhouwei  | zhuoweiyan |
 
 
 ##  Project 1 Deliverables
