@@ -12,7 +12,7 @@ Do not modify the name of SideBar arbitrarily
 
 ## Team Members  
 
-CCID    Github_ID
+**CCID    Github_ID**
 
 iyurychu Iury1
 
