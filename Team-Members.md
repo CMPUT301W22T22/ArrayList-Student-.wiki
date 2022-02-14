@@ -1,8 +1,0 @@
-## Team Members  
-
-iyurychu Iury1  
-vparab vinay-parab  
-jmgraham Intilyc  
-haoyu16 HyZ7846  
-jiemin Int-0X7FFFFFFF  
-zhouwei zhuoweiyan  
