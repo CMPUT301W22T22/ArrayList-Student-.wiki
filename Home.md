@@ -35,6 +35,7 @@ zhouwei zhuoweiyan
 * [Product Backlog](https://github.com/CMPUT301W22T22/ArrayList-Student-/projects/2)
 * [Storyboard and roles](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/Object-Oriented-Analysis)
+* [User Interface Mockups](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/User-Interface-Mockups)
 
 
 ##  Project 3 Deliverables
