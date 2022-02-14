@@ -23,7 +23,7 @@ zhouwei zhuoweiyan
 
 ##  Project 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W22T22/ArrayList-Student-/projects/2)
-* [Storyboard and roles](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [Storyboard and roles](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/Storyboard-Sequences)
 
 
 ##  Project 3 Deliverables
