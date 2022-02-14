@@ -29,7 +29,7 @@ Do not modify the name of SideBar arbitrarily
 
 ##  Project 1 Deliverables
 
-[Team Members](https://github.com/CMPUT301W22T22/ArrayList-Student-/blob/main/doc/team.txt)
+* [Team Members](https://github.com/CMPUT301W22T22/ArrayList-Student-/blob/main/doc/team.txt)
 
 ##  Project 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W22T22/ArrayList-Student-/projects/2)
