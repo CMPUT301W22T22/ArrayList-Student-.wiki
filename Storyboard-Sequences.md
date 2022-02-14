@@ -1,5 +1,5 @@
 ## Links used for collaboration
-[Made by Lucid provided by Ian](https://lucid.app/lucidchart/34c1b9df-b469-478d-adce-b505748230ba/edit?invitationId=inv_b112abae-81dc-4a5e-bba7-5922c71d3fe0)
+[Made by Lucidchart provided by Ian](https://lucid.app/lucidchart/34c1b9df-b469-478d-adce-b505748230ba/edit?invitationId=inv_b112abae-81dc-4a5e-bba7-5922c71d3fe0)
 
 ## Roles:
 
