@@ -20,6 +20,7 @@ Do not modify the name of SideBar arbitrarily
 | haoyu16  | HyZ7846 |
 | jiemin  | Int-0X7FFFFFFF |
 | zhouwei  | zhuoweiyan |
+| kbererto | ATAKieran |
 
 
 ##  Project 1 Deliverables
