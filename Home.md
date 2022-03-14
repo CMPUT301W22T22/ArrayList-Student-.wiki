@@ -36,5 +36,8 @@ Do not modify the name of SideBar arbitrarily
 
 ##  Project 3 Deliverables
 
+* [UML](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/UML)
+
+
 ##  Project 4 Deliverables
 
