@@ -19,7 +19,7 @@ Do not modify the name of SideBar arbitrarily
 | jmgraham  | Intilyc |
 | haoyu16  | HyZ7846 |
 | jiemin  | Int-0X7FFFFFFF |
-| zhouwei  | zhuoweiyan |
+| <del>zhouwei  | <del>zhuoweiyan |
 | kbererto | ATAKieran |
 
 
