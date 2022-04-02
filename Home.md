@@ -16,7 +16,7 @@ Do not modify the name of SideBar arbitrarily
 |  ----  | ----  |
 | iyurychu  | Iury1 |
 | vparab  | vinay-parab |
-| jmgraham  | Intilyc |
+| <del>jmgraham  | <del>Intilyc |
 | haoyu16  | HyZ7846 |
 | jiemin  | Int-0X7FFFFFFF |
 | <del>zhouwei  | <del>zhuoweiyan |
