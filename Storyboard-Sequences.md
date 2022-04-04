@@ -18,4 +18,4 @@
 ![Storyboard Sequences](https://github.com/CMPUT301W22T22/ArrayList-Student-/blob/main/doc/Storyboard.template.-.Page.1-1.png)
 
 ## .PDF Vision
-[If the picture is illegible or cannot be loaded, you can click here to download the PDF file](https://github.com/CMPUT301W22T22/ArrayList-Student-/blob/main/doc/Storyboard template - project part 4.pdf)
+[If the picture is illegible or cannot be loaded, you can click here to download the PDF file](https://github.com/CMPUT301W22T22/ArrayList-Student-/blob/main/doc/Storyboard.template.-.Page.1.pdf)
