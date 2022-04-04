@@ -40,4 +40,5 @@ Do not modify the name of SideBar arbitrarily
 
 
 ##  Project 4 Deliverables
+See above to access UML and Storyboard
 
