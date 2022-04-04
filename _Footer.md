@@ -4,4 +4,4 @@
 
 * [UML](https://github.com/CMPUT301W22T22/ArrayList-Student-/wiki/UML)
 
-[UML](https://github.com/CMPUT301W22T22/ArrayList-Student-/doc/finalUML.pdf)
+[UML](https://github.com/CMPUT301W22T22/ArrayList-Student-/blob/main/doc/finalUML.pdf)
